@@ -1,0 +1,429 @@
+===============================================================================
+                    NOTE D'AMÉLIORATION — DALLE D'AMOUR
+                    Volet 1 du triptyque : LA ZADE — le mâle propre
+                    Auteur : Menen Szymon
+                    Date : 2026-04-20
+===============================================================================
+
+Document de synthèse. Double lecture : critique de théâtre + retour de
+production. Rassemble les observations faites sur la note d'intention (note.pdf)
+et sur le texte du premier volet (script_v2.js).
+
+
+-------------------------------------------------------------------------------
+1. DIAGNOSTIC GÉNÉRAL
+-------------------------------------------------------------------------------
+
+La note d'intention (Dalle d'amour, 7 pages, Canva) SOUS-VEND le texte.
+Elle est auto-réflexive à 90%, théorise le dispositif avant de le faire vivre,
+et ne donne pas à lire un personnage, un arc, une réplique. Un programmateur
+qui lit la note seule ne sait pas ce qu'il achète.
+
+Le texte (script_v2.js, 134 scènes), lui, TIENT DEBOUT SEUL. C'est une vraie
+tragédie contemporaine, puissante, avec une langue singulière. Le dispositif
+visual novel est un bonus formel, pas le cœur.
+
+Conséquence stratégique : faire circuler le texte, pas la note. La note doit
+être réécrite pour servir le texte, pas l'inverse.
+
+
+-------------------------------------------------------------------------------
+2. CE QUI FONCTIONNE — À PROTÉGER
+-------------------------------------------------------------------------------
+
+2.1. LA LANGUE
+  Le mélange alexandrins altérés médiévisants (losengier, ost de papelards,
+  oncques, parbleu, point de) et jargon contemporain (gaslighting, valid,
+  token, SaaS, marxisme TikTok, mon cœur cet open source) n'est pas un effet
+  de surface : c'est la thèse du texte. La parole militante qui se prétend
+  neuve réactive un vieux théâtre de cour — flatteurs, calomniateurs,
+  écuyers. Les M sont des courtisans déguisés en déconstruits.
+  C'est la signature d'auteur.
+
+2.2. LE CHIEN
+  Vrai protagoniste secret. Chœur, oracle, animal attaché, témoin non-humain.
+  5 interventions seulement, qui structurent toute la tragédie.
+  La dernière réplique — "Ailleurs, dans une autre cuisine, dans une autre
+  maison sur une autre colline, quelqu'un met la table. On ne sait pas encore
+  pour qui." — est glaçante et parfaite.
+
+2.3. LA LIGNE POLITIQUE
+  Phrase-clé : "toutes ces maisons sur toutes ces collines font le même bruit
+  quand elles mangent." Wendy (TERF maternantes), Gaulois (identitaires folk),
+  désaxés (tech-fascistes), maison blanche (consultants ovni), et la ZAD
+  elle-même. Le texte n'est pas une satire anti-woke — c'est une satire de
+  toutes les tribus qui croient se sauver en groupe. Ce refus du camp est la
+  protection politique du texte et sa force rare.
+
+2.4. LA MORTE-VIVANTE
+  Motif tenu du bar jusqu'au bus, sans faiblesse.
+    - Scène 1 : "Personne n'a remarqué qu'elle était morte"
+    - Scène 7 : "Elle saigne depuis ce matin"
+    - Jour 22 : "Je ne sens plus mes doigts"
+    - Jour 29 : "Mes ongles sont tombés ce matin"
+    - Jour 31 : bouchère malgré elle, puis zombie dans le bus
+  Elle devient M. Le cycle se referme. Conte noir, pharmakos contemporain.
+
+2.5. LES FAUX-CHOIX
+  Dispositif méta-formel juste : "Le choix ne change rien parce que le choix
+  n'existe pas." Le dispositif interactif dit la même chose que le fond.
+  Cohérence complète entre forme et sens.
+
+
+-------------------------------------------------------------------------------
+3. POINTS D'AMÉLIORATION — ACTIONS CONCRÈTES
+-------------------------------------------------------------------------------
+
+3.1. RÉÉCRIRE LA NOTE D'INTENTION
+  État actuel : 90% auto-réflexive, 0% incarnée.
+  Cible : 1 page maximum.
+  Doit contenir :
+    - Un pitch de 3 lignes.
+    - Une scène ou extrait clé (10-15 lignes du texte).
+    - La phrase de force : "toutes ces maisons font le même bruit quand elles
+      mangent."
+    - Le dispositif triptyque (web / lecture / scène) en 3 phrases.
+  Retirer : les paragraphes qui se contemplent ("entre-deux", "attraction-
+  répulsion", "dispositifs qui dérivent"). Garder pour entretiens ou dossier
+  dramaturgique, pas pour la note d'ouverture.
+
+3.2. RECONSIDÉRER LE SOUS-TITRE "LE MÂLE PROPRE"
+  Le sous-titre cadre le texte comme une satire de genre ciblée. Or le texte
+  est plus large : les M sont non-genrés ("faut dire les gens, pas les gars"),
+  la critique touche toutes les communautés, la protagoniste elle-même devient
+  prédatrice à la fin. Le sous-titre va faire mal-lire la pièce par certains
+  programmateurs et public. À retravailler ou retirer.
+
+3.3. COUPES CIBLÉES DANS LE BLOC 2 "LA FAIM QUI MONTE"
+  Scènes satiriques redondantes (catalogue qui fatigue) :
+    - Scène 29 (restes, plancher, calsif)
+    - Scène 30 (jus de chiotte, flan d'avant-guerre)
+    - Scène 35 (wendy vampires)
+    - Scène 37 (Gaulois du bois)
+    - Scène 38 (désaxés du bas)
+  Garder les plus drôles et incisives. Viser une économie : 2-3 scènes de
+  satire tribale suffisent à installer le motif "toutes les collines".
+  Objectif : passer de 134 à ~100 scènes sans restructurer.
+
+3.4. RYTHMER LE MONOLOGUE DU GORE (SCÈNES 119-129)
+  Magnifique mais long : 10 scènes de vers après un gore déjà posé. Au plateau,
+  sans variation forte (voix, lumière, corps), on s'éteint.
+  Suggestions :
+    - Insérer 1-2 interventions du CHIEN dans la séquence.
+    - Prévoir indications de rupture (didascalies courtes) pour le metteur en
+      scène.
+    - Ou condenser en 6-7 scènes denses.
+
+3.5. RÉÉQUILIBRER LE CHOIX FINAL
+  Asymétrie actuelle :
+    - Branche "Partir dignement" (103-105) : 3 scènes de colère puis saut
+      direct au massacre.
+    - Branche "Rester une nuit de plus" (106-108) : elle apprend à devenir M
+      avant le massacre.
+  La branche "Rester" est dramaturgiquement plus juste (elle fait partie des
+  murs, papier peint qui se décolle, puis éclate). "Partir dignement" manque
+  d'une étape — l'entre-deux, la tentative avortée, la solitude du départ.
+  Option : développer la branche Partir, ou assumer l'asymétrie comme trait
+  dramaturgique (tous les chemins mènent au gore, mais certains plus vite).
+
+3.6. SIGNALISATION DES M MULTIPLES
+  La désignation "M" pour tout le monde est une vraie idée (indifférenciation
+  du groupe). Au plateau ça passera. À la page, dans les scènes de
+  confrontation où plusieurs M se succèdent (cercle de parole, AG, dessert),
+  envisager M1 / M2 / M3 pour clarifier la lecture. Ne pas toucher au reste.
+
+3.7. DÉ-CRISTALLISER LE JARGON
+  Risque identifié : une grande partie du lexique woke utilisé ("valid",
+  "safe", "safe space", "token", "construct", "déconstruit", "care", "charge",
+  "horizontalité", "safe space précaire", "ethnographie du woke") est une
+  capsule temporelle 2022-2024. Dans trois ans, le texte aura l'odeur d'une
+  période très précise. Le contraste avec l'archaïque n'est pas une
+  protection : il AMPLIFIE la datation.
+  Actions :
+    - Trier le jargon en deux colonnes :
+        (a) termes structurants, à garder (gaslighting, déconstruction,
+            horizontalité) — déjà installés dans la langue.
+        (b) termes de Twitter 2023 (valid, token, construct utilisé seul,
+            "c'est du care") — à remplacer ou à creuser.
+    - Pour (b), inventer des équivalents tordus ou archaïsants qui gardent
+      la fonction satirique sans dater : transformer le jargon en langue de
+      cour, pas en calque du lexique 2024.
+    - Objectif : que le texte soit lisible en 2035 sans glossaire.
+  Ce geste renforce la thèse : la langue militante COMME langue de cour,
+  pas comme photographie d'un moment Twitter.
+
+3.8. PISTE EN EXPLORATION — NOMMAGE DES PERSONNAGES (var1 / var2 / M)
+  Intuition de l'auteur : les noms enferment. Nommer "Marie", "Antoine",
+  "Léa", c'est genrer, situer socialement, fixer une origine. La
+  dépersonnalisation actuelle (tous "M") n'est pas un défaut dramaturgique,
+  c'est un CHOIX : les individus de la ZAD sont interchangeables, instances
+  d'une même boucle. Le texte le dit formellement.
+  Piste proposée : pousser la logique jusqu'à une esthétique de code.
+  Option 1 — Asymétrie (recommandée)
+    - Elle reste "M". La lettre garde son ambiguïté riche : militante,
+      mâle, moi, mort, morte, "aime", variable sous-entendue, lettre pure.
+      C'est une humaine habitable.
+    - Les autres deviennent "var1", "var2", "var3". Instances d'une boucle,
+      déshumanisés par la forme même.
+    - Son arc devient visible formellement : elle commence M (habitée),
+      elle finit instance de leur boucle (var-n+1). Le basculement formel
+      PORTE la tragédie au lieu de l'annuler.
+    - Au plateau : le chœur est annoncé comme "var1 : ...", "var2 : ...",
+      elle seule garde la lettre.
+  Option 2 — Symétrie radicale
+    - Tout le monde en var1, var2, var3... y compris elle.
+    - La visual novel peut alors afficher du vrai code :
+        M = new ZADiste(var1)
+        var2.talk(M)
+    - Cohérence maximale avec l'esthétique interface / dispositif.
+    - CONDITION : abandonner la langue médiévisante dans la bouche des var
+      (ou créer un contraste maximum langue archaïque / nommage code).
+  Risque commun aux deux options :
+    - "Var1 var2" ferme le texte sur le registre code. On perd l'ambiguïté
+      que "M" offre (militant / mâle / moi / aime / morte / lettre).
+    - Le public non-geek peut lire ça comme un tic formel 2010 (Ghost in
+      the Shell pour théâtre).
+  → Action : tester une scène-témoin (par exemple le dessert scène 30 ou
+  l'AG idée volée 67-73) en version var1/var2 vs M unique, lire à voix
+  haute, observer ce qui gagne et ce qui se perd. Décider ensuite.
+
+
+-------------------------------------------------------------------------------
+4. RÉFÉRENCES / FAMILLE ESTHÉTIQUE
+-------------------------------------------------------------------------------
+
+  - Koltès            Dans la solitude des champs de coton
+                      (parole comme combat, deal nocturne)
+  - Pommerat          Cendrillon, Ma chambre froide
+                      (noirceur contée, tragédie domestique)
+  - Novarina                (lyrisme sale, langue inventée)
+  - Wajdi Mouawad     Littoral, Incendies
+                      (conte tragique, figure de la fille)
+  - Heiner Müller     Hamlet-machine
+                      (chœur fragmenté, langue-cadavre)
+  - Tiphaine Raffier               (satire contemporaine en vers)
+
+Côté visual novel / dispositif :
+  - Butterfly Soup, Doki Doki Literature Club (faux-choix comme geste).
+
+
+-------------------------------------------------------------------------------
+5. STRATÉGIE DE PRODUCTION
+-------------------------------------------------------------------------------
+
+5.1. ANGLES PRESSE
+  - "Tragédie contemporaine en alexandrins éclatés"
+    cibles : Télérama, Libération, Les Inrocks, Le Monde, AOC.
+  - "Satire des communautés militantes qui refuse le camp"
+    cibles : Mediapart, AOC, Philosophie Magazine.
+  - "Visual novel + théâtre + chœur"
+    cibles : Numerama, Usbek & Rica, France Culture.
+
+5.2. PROGRAMMATION
+  Labo d'écriture :
+    - Chantiers d'Europe (Théâtre de la Ville)
+    - Actoral (Marseille)
+    - Sujets à vif (SACD, Avignon OFF)
+  Création :
+    - Théâtre Paris-Villette
+    - Nanterre-Amandiers (labo)
+    - Théâtre Ouvert
+    - Comédie de Reims
+  Festivals numériques :
+    - Némo
+    - Scopitone
+
+5.3. STRATÉGIE TRIPTYQUE (POSITION DE L'AUTEUR)
+  Le triptyque n'est PAS un piège budgétaire — c'est une stratégie inverse.
+  Principe retenu :
+    - La pièce EN LIGNE est le dossier de presse. C'est le manifeste, la
+      carte de visite, l'œuvre consultable, la preuve vivante du texte.
+    - La forme scénique est OPTIONNELLE. Si une coprod émerge, on la fait.
+      Sinon, l'œuvre existe déjà, en ligne.
+    - Les trois textes du triptyque sont COURTS et conçus pour la
+      production : pas d'empilement lourd, des formes autonomes et
+      circulables.
+  Conséquence : inverser la logique de démarchage.
+    - Ne pas vendre un "projet à produire" aux scènes.
+    - Publier le manifeste en ligne, le rendre lisible/jouable/partageable.
+    - Laisser les metteur·e·s en scène et programmateur·ice·s venir à la
+      forme scénique, pas l'inverse.
+  Cette posture est plus juste que le circuit subventionné classique pour un
+  auteur-codeur : tu gardes la main sur l'œuvre, tu n'es pas dépendant d'une
+  validation institutionnelle préalable, et la forme en ligne peut vivre
+  seule en cas de non-production.
+
+5.4. BUDGET (estimation, SI production scénique)
+  Version minimale (1 acteur·ice + régie vidéo + dispositif web)
+    40 000 - 50 000 € avec coproduction.
+  Version chœur complet (alexandrins collectifs, 3-5 comédien·nes)
+    120 000 - 180 000 €. Exige coprod CDN.
+
+5.5. LIGNES DE SUBVENTION (si scénique)
+  - CNC (dispositifs numériques innovants)
+  - DRAC (aide à la création dramatique)
+  - SACD (Fonds de création interactive)
+  - Fondation SACEM / Copie privée (chœur)
+
+5.6. CONDITIONS PRÉALABLES AVANT DÉMARCHAGE (si scénique)
+  1. Réécriture de la note d'intention (1 page).
+  2. Coupes ciblées (objectif ~100 scènes).
+  3. Dossier avec 3 scènes-clés :
+       - Le Bar (3-6)
+       - Les maisons sur les collines (34-41)
+       - Le bus final (130-134)
+  4. Lecture publique en labo. Le texte DOIT être entendu avant mise en scène.
+  5. Dramaturge reconnu·e attaché·e au projet.
+
+
+-------------------------------------------------------------------------------
+6. PRIORITÉS IMMÉDIATES
+-------------------------------------------------------------------------------
+
+Ordre recommandé :
+
+  [1] Réécrire la note d'intention (1 page, incarnée).
+  [2] Passer sur le texte : coupes bloc 2, rythme monologue gore.
+  [3] Dé-cristalliser le jargon (voir §3.7).
+  [4] Tester la piste var1/var2/M sur une scène-témoin (voir §3.8).
+  [5] Reconsidérer le sous-titre et le titre "Dalle d'amour".
+  [6] Finaliser la version EN LIGNE comme manifeste / dossier de presse.
+  [7] Diffuser le lien : presse, réseaux, communautés théâtrales.
+  [8] Laisser venir les metteur·e·s en scène, pas l'inverse.
+  [9] Si contact scénique : lecture publique, dramaturge, coprod.
+
+
+-------------------------------------------------------------------------------
+7. LECTURE CONTRARIANTE — ARGUMENTS OPPOSÉS
+-------------------------------------------------------------------------------
+
+Cette section retourne les positions précédentes. À lire comme un
+garde-fou intellectuel : tout ce qui peut être reproché au projet par un
+lecteur adverse, sévère, ou simplement lucide. Ne pas confondre avec un
+verdict. Servir à blinder le texte contre ses angles morts.
+
+7.1. LA LANGUE N'EST PAS UNE SIGNATURE, C'EST UNE RECETTE
+  Alexandrins archaïsants + jargon woke : Olivier Py le fait, Ascanio
+  Celestini le fait, la scène slam post-2015 le fait. "Losengier" +
+  "gaslighting" en rime n'est pas un geste d'auteur, c'est un move de poetry
+  slam élevé au théâtre. Et la moitié du jargon utilisé est une capsule
+  temporelle 2022-2024 : dans trois ans, le texte sentira une époque très
+  précise. Le contraste avec l'archaïque ne protège pas, il AMPLIFIE la
+  datation.
+  → Contre-mesure : voir §3.7 (dé-cristallisation du jargon).
+
+7.2. LE CHIEN EST UN PERSONNAGE DE DEVOIR DE DRAMATURGIE
+  Animal-chœur, attaché au poteau, oracle non-humain — c'est le cliché
+  enseigné en licence d'études théâtrales depuis 2010. Mouawad, Pommerat,
+  Liddell, tout le monde a son animal. Le CHIEN n'a pas d'arc, il lâche des
+  phrases sages aux moments stratégiques. Ce n'est pas un personnage, c'est
+  un dispositif rhétorique déguisé en créature.
+  → Contre-mesure possible : donner au CHIEN un vrai arc (désir, trajectoire,
+  fin qui lui appartient), ou assumer la fonction chorale sans le
+  personnifier.
+
+7.3. "TOUTES LES MAISONS FONT LE MÊME BRUIT" EST UN MENSONGE CENTRISTE
+  Le geste qui protège politiquement le texte est aussi le plus fragile.
+  Mettre la ZAD, les TERF, les identitaires folk, les tech-fascistes et les
+  consultants ovni sur la même ligne, c'est du "les extrêmes se rejoignent"
+  habillé en radicalité. La critique de la ZAD woke prend 100 scènes avec
+  détails savoureux. La critique des autres communautés prend 3 lignes
+  chacune, en caricature rapide. Le texte tape surtout à gauche en faisant
+  semblant de taper partout. Un lecteur de mauvaise foi peut récupérer le
+  texte pour un discours réactionnaire sans retoucher une virgule.
+  → Contre-mesure possible : étoffer une ou deux des autres maisons
+  (Gaulois, désaxés) avec la même densité satirique que la ZAD, pour
+  rééquilibrer le coup.
+
+7.4. L'HÉROÏNE MORTE DÈS LA SCÈNE 1 TUE LE TRAGIQUE
+  "Personne n'a remarqué qu'elle était morte" : joli, mais ça foreclôt
+  l'arc. Elle ne peut pas tomber, elle est tombée. Le bloc 2 n'est donc pas
+  un crescendo mais un catalogue d'illustrations d'une conclusion déjà
+  prise. Le massacre final n'est pas mérité dramaturgiquement, il est
+  mécanique.
+  → Contre-mesure possible : restaurer UN moment d'espoir ou d'ambiguïté
+  dans le bloc 2, même court, pour que la chute au jour 31 existe comme
+  chute et pas comme accomplissement.
+
+7.5. LES FAUX-CHOIX SE CONTREDISENT
+  "Le choix ne change rien parce que le choix n'existe pas" dans un
+  dispositif où l'on clique pour avancer. Le medium dit "tu es libre", le
+  texte dit "tu ne l'es pas". La résolution "ah, toute liberté est illusion"
+  est une lecture adolescente. Version honnête : soit les choix branchent
+  réellement, soit on supprime le dispositif.
+  → Contre-mesure possible : garder UN choix qui branche réellement, pour
+  que les autres faux-choix aient du poids par contraste.
+
+7.6. LA PROTAGONISTE EST UN TROU EN FORME DE VICTIME
+  Elle s'appelle "M" quand elle parle, comme tous les autres. Thématiquement
+  joli (elle devient eux). Dramaturgiquement : on ne la connaît jamais en
+  propre. Elle n'a pas de voix qui lui appartienne avant de se faire prendre
+  celle des autres. Risque au plateau : pornographie du féminin martyrisé
+  sous couvert de féminisme lucide.
+  → Contre-mesure possible : UN moment, une scène, un souvenir, où elle
+  parle d'elle-même en dehors de la ZAD et de son naufrage. Une image,
+  un nom, un désir pré-massacre.
+
+7.7. LA NOTE D'INTENTION TRAHIT LE TEXTE (SÉVÈRE)
+  Langage de dossier M2 Arts & Médias : "tension constante", "entre-deux",
+  "attraction-répulsion", "logique de boucle et de fragmentation". Tout auteur
+  interchangeable peut écrire ça. C'est l'exact opposé du texte, qui est
+  singulier.
+  → Contre-mesure : voir §3.1 (réécriture complète de la note).
+
+
+-------------------------------------------------------------------------------
+8. POSITION DE L'AUTEUR FACE À LA LECTURE CONTRARIANTE
+-------------------------------------------------------------------------------
+
+Réponses explicites de l'auteur aux points §7, pour acter ce qui est
+défendu et ce qui est concédé.
+
+8.1. SUR LE TRIPTYQUE (CONCÉDÉ PARTIELLEMENT / DÉFENDU)
+  Le reproche "triptyque = suicide gestionnaire" est rejeté.
+  Le triptyque est un ensemble de trois textes COURTS, pensés pour la
+  production. La forme scénique n'est pas l'horizon obligatoire — elle est
+  une option. Le projet existe déjà s'il existe en ligne.
+  La pièce en ligne EST le dossier de presse, EST le manifeste. Si la
+  production scénique émerge, elle émerge depuis le manifeste.
+  → Action : voir §5.3. Cette position inverse toute la stratégie prod.
+
+8.2. SUR LE TITRE (CONCÉDÉ, EN RÉFLEXION)
+  "Dalle d'amour" comme portmanteau facile : argument accepté. L'auteur
+  reconnaît la fragilité du titre et le met en réflexion. Un bon titre
+  n'explique pas sa blague.
+  → Action : voir §3.8 (à ajouter lors de la décision finale sur le titre).
+
+8.3. SUR LA DATATION DU JARGON (CONCÉDÉ, ACTION EN COURS)
+  Argument accepté : les références et lexiques doivent être intemporels,
+  ne pas cristalliser une période. La langue militante doit tenir comme
+  langue de cour, pas comme capture Twitter 2023.
+  → Action : voir §3.7 (dé-cristalliser le jargon). Priorité confirmée.
+
+8.4. SUR LA LANGUE, LE CHIEN, LA LIGNE POLITIQUE, L'HÉROÏNE-TROU
+  Points à méditer sans décision immédiate. L'auteur se réserve le droit
+  d'assumer certains de ces "défauts" comme des choix, à condition de les
+  tenir jusqu'au bout :
+    - Si le CHIEN reste dispositif, l'assumer plutôt que le camoufler.
+    - Si l'héroïne est creuse par design, le revendiquer dans la note
+      d'intention et dans la mise en scène.
+    - Si la langue est jeu, ne pas prétendre qu'elle est neuve.
+  Le cynisme assumé protège mieux que la prétention naïve.
+
+
+-------------------------------------------------------------------------------
+9. VERDICT GLOBAL
+-------------------------------------------------------------------------------
+
+  Texte : 8,5 / 10 (lecture bienveillante) — 6 / 10 (lecture contrariante).
+  Note d'intention : 3-5 / 10. À réécrire.
+  Dispositif : cohérent avec le fond, non-gadget.
+  Producibilité : le manifeste en ligne EST la production. Le reste est
+  option.
+
+  Stratégie retenue : publier en ligne d'abord, laisser venir la scène.
+  Labo 2026 / création 2027 = scénario optionnel, pas obligatoire.
+
+===============================================================================
+                              FIN DE LA NOTE
+===============================================================================

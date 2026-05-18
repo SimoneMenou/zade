@@ -1,0 +1,382 @@
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --bg: #0a0a0a;
+  --ink: #e8e6e0;
+  --dim: #6a6862;
+  --line: #1a1a1a;
+  --redact: #1f1f1f;
+  --redact-on: #e8e6e0;
+  --jeme: #d8d2c4;
+  --interloc: #b6b6b0;
+  --evidence-bg: #121212;
+  --evidence-border: #2a2a28;
+  --accent: #1e3a8a;
+  --max: 720px;
+  --pad: 24px;
+}
+
+html, body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Courier Prime', 'Courier New', ui-monospace, monospace;
+  font-size: 16px;
+  line-height: 1.55;
+  min-height: 100dvh;
+  overflow-x: hidden;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  background-image:
+    radial-gradient(circle at 20% 0%, rgba(255,255,255,0.015), transparent 40%),
+    radial-gradient(circle at 80% 100%, rgba(255,255,255,0.012), transparent 50%);
+}
+
+/* ── HEADER ── */
+
+.pp-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px var(--pad);
+  background: linear-gradient(180deg, var(--bg) 75%, rgba(10,10,10,0));
+  border-bottom: 1px solid var(--line);
+}
+
+.pp-back {
+  color: var(--dim);
+  text-decoration: none;
+  font-size: 1.3rem;
+  line-height: 1;
+  padding: 4px 8px;
+  border: 1px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+.pp-back:hover, .pp-back:focus { color: var(--ink); border-color: var(--line); }
+
+.pp-meta { flex: 1; }
+
+.pp-meta-line {
+  font-size: 0.72rem;
+  letter-spacing: 0.32em;
+  color: var(--ink);
+  text-transform: uppercase;
+}
+
+.pp-meta-sub {
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  color: var(--dim);
+  text-transform: uppercase;
+  margin-top: 4px;
+}
+
+/* ── TRANSCRIPT ── */
+
+#transcript {
+  flex: 1;
+  width: 100%;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 28px var(--pad) 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.cue {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  opacity: 0;
+  transform: translateY(6px);
+  animation: cue-in 320ms ease forwards;
+}
+
+@keyframes cue-in {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.cue-speaker {
+  font-size: 0.62rem;
+  letter-spacing: 0.28em;
+  color: var(--dim);
+  text-transform: uppercase;
+}
+
+.cue-text {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* ── INTERLOCUTEUR (gauche) ── */
+
+.cue.interloc {
+  align-items: flex-start;
+  align-self: flex-start;
+  max-width: 92%;
+}
+.cue.interloc .cue-speaker { color: var(--dim); }
+.cue.interloc .cue-text {
+  color: var(--interloc);
+  border-left: 1px solid var(--line);
+  padding-left: 12px;
+}
+
+/* ── JEME (droite) ── */
+
+.cue.jeme {
+  align-items: flex-end;
+  align-self: flex-end;
+  max-width: 95%;
+  text-align: right;
+}
+.cue.jeme .cue-speaker { color: var(--dim); }
+.cue.jeme .cue-text {
+  color: var(--jeme);
+  border-right: 1px solid var(--line);
+  padding-right: 12px;
+  position: relative;
+}
+
+/* glitch léger côté JEME — déclenché par classe .glitch ponctuelle */
+.cue.jeme .cue-text.glitch::after {
+  content: attr(data-text);
+  position: absolute;
+  top: 0; right: 12px;
+  color: var(--jeme);
+  opacity: 0.35;
+  transform: translate(1px, 1px);
+  pointer-events: none;
+  mix-blend-mode: screen;
+  animation: glitch-tick 5.4s steps(1) infinite;
+}
+
+@keyframes glitch-tick {
+  0%, 96%, 100% { opacity: 0; transform: translate(0,0); }
+  97% { opacity: 0.4; transform: translate(2px, -1px); }
+  98% { opacity: 0.25; transform: translate(-1px, 1px); }
+  99% { opacity: 0.5; transform: translate(1px, 0); }
+}
+
+/* RAP — JEME en bloc full-width */
+.cue.jeme.rap {
+  align-self: stretch;
+  max-width: 100%;
+  text-align: left;
+}
+.cue.jeme.rap .cue-text {
+  border-right: none;
+  border-left: 2px solid var(--accent);
+  padding: 8px 14px;
+  background: rgba(30, 58, 138, 0.06);
+  color: var(--ink);
+  font-style: italic;
+}
+
+/* JEME en vers — léger plus serré */
+.cue.jeme.verse .cue-text {
+  font-style: italic;
+}
+
+/* didascalie / observation — sans speaker, centré, dim */
+.cue.didasc {
+  align-self: center;
+  max-width: 88%;
+  text-align: center;
+}
+.cue.didasc .cue-speaker { display: none; }
+.cue.didasc .cue-text {
+  color: var(--dim);
+  font-size: 0.85rem;
+  border: none;
+  padding: 4px 10px;
+  font-style: italic;
+}
+
+/* ── PIÈCE À CONVICTION ── */
+
+.cue.evidence {
+  align-self: center;
+  max-width: 100%;
+  width: 100%;
+}
+.cue.evidence .cue-speaker { display: none; }
+.cue.evidence .cue-text {
+  display: block;
+  background: var(--evidence-bg);
+  border: 1px solid var(--evidence-border);
+  padding: 14px 16px;
+  font-size: 0.86rem;
+  color: var(--ink);
+  border-left: 3px solid var(--accent);
+}
+.cue.evidence .ev-label {
+  display: block;
+  font-size: 0.6rem;
+  letter-spacing: 0.3em;
+  color: var(--dim);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+/* AUDIO — pseudo-player */
+.cue.audio .cue-text {
+  font-style: normal;
+}
+.audio-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+  padding: 8px 0;
+  border-top: 1px dashed var(--evidence-border);
+}
+.audio-bar::before {
+  content: "▶";
+  color: var(--accent);
+  font-size: 0.9rem;
+}
+.audio-bar-track {
+  flex: 1;
+  height: 1px;
+  background: var(--evidence-border);
+  position: relative;
+}
+.audio-bar-track::after {
+  content: "";
+  position: absolute;
+  left: 0; top: -1px;
+  height: 3px;
+  background: var(--accent);
+  width: 0%;
+  animation: audio-progress 6s linear forwards;
+}
+@keyframes audio-progress {
+  to { width: 100%; }
+}
+.audio-quote {
+  margin-top: 10px;
+  color: var(--ink);
+  font-style: italic;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+/* ── REDACT (mots censurés) ── */
+
+.redact {
+  display: inline-block;
+  background: var(--redact);
+  color: var(--redact);
+  padding: 0 4px;
+  margin: 0 1px;
+  border-radius: 1px;
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.18s, background 0.18s;
+  position: relative;
+}
+.redact::before {
+  content: attr(data-mask);
+  visibility: hidden;
+}
+.redact:hover, .redact.revealed, .redact:active {
+  background: var(--bg);
+  color: var(--redact-on);
+  outline: 1px dashed var(--evidence-border);
+}
+
+/* certains redact ont un état "alt" — révèle un texte différent */
+.redact.alt::before {
+  content: attr(data-alt);
+}
+
+/* ── FOOTER ── */
+
+.pp-footer {
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  padding: 14px var(--pad) calc(14px + env(safe-area-inset-bottom));
+  background: linear-gradient(0deg, var(--bg) 70%, rgba(10,10,10,0));
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.6rem;
+  letter-spacing: 0.28em;
+  color: var(--dim);
+  text-transform: uppercase;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.pp-hint {
+  animation: hint-pulse 2.4s ease-in-out infinite;
+}
+
+@keyframes hint-pulse {
+  0%, 100% { opacity: 0.45; }
+  50% { opacity: 1; }
+}
+
+.pp-footer.done .pp-hint { display: none; }
+.pp-footer.done::before {
+  content: "L'AUDITION EST INTERROMPUE.";
+  color: var(--ink);
+  letter-spacing: 0.3em;
+}
+
+/* tap global — le body est cliquable, sauf liens et redactions */
+body { cursor: pointer; }
+a, .redact { cursor: pointer; }
+
+/* ── EFFETS ── */
+
+/* curseur de saisie pendant la frappe */
+.typing::after {
+  content: "▍";
+  display: inline-block;
+  margin-left: 2px;
+  color: var(--accent);
+  animation: caret 0.7s steps(1) infinite;
+}
+@keyframes caret {
+  50% { opacity: 0; }
+}
+
+/* micro flicker très ponctuel sur tout le côté JEME */
+.cue.jeme.flicker {
+  animation: cue-in 320ms ease forwards, flicker-once 4.2s ease 1.2s infinite;
+}
+@keyframes flicker-once {
+  0%, 96.5%, 100% { filter: none; }
+  97% { filter: brightness(1.4) contrast(1.1); }
+  97.5% { filter: brightness(0.6); }
+  98% { filter: none; }
+}
+
+/* responsive — moins d'écart vertical sur petit écran */
+@media (max-width: 520px) {
+  :root { --pad: 16px; }
+  html, body { font-size: 15px; }
+  #transcript { gap: 18px; padding-top: 18px; padding-bottom: 110px; }
+  .cue.interloc, .cue.jeme { max-width: 100%; }
+  .pp-meta-line { font-size: 0.66rem; letter-spacing: 0.26em; }
+  .pp-meta-sub { font-size: 0.6rem; }
+}
+
+/* respect reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  .cue, .cue.jeme.flicker { animation: cue-in 1ms ease forwards; }
+  .cue.jeme .cue-text.glitch::after { animation: none; }
+  .pp-hint { animation: none; opacity: 0.7; }
+  .audio-bar-track::after { animation: audio-progress 6s linear forwards; }
+}

@@ -1,0 +1,188 @@
+===============================================================================
+           TEST DE NOMMAGE — SCÈNE AG "L'IDÉE VOLÉE" (67-73)
+                    3 versions comparées pour lecture à voix haute
+===============================================================================
+
+Contexte dramaturgique : elle a préparé ses mots, prend la parole en AG,
+une autre personne enchaîne en creditant quelqu'un d'autre. L'idée est
+volée devant elle. Elle capitule.
+
+
+-------------------------------------------------------------------------------
+VERSION 0 — ORIGINAL (tous M)
+-------------------------------------------------------------------------------
+
+M : En AG j'ai parlé,
+    j'avais préparé mes mots,
+    La merde sur le sol,
+    les asticots la merde en bocaux,
+    Que je suis seule à frotter
+    et que personne ne voit,
+    Dans l'horizontalité
+    c'est moi qui gratte le bois.
+
+M : Merci pour ton partage,
+    c'est courageux, vraiment.
+    Quelqu'un veut rebondir ?
+
+M : Ça rejoint un truc lu
+    sur la charge mentale,
+    Faudrait un tableau clair.
+    J'avais proposé ça
+    y a trois mois d'ailleurs.
+
+M : Ah oui c'est vrai, c'est M
+    qui avait eu l'idée d'ailleurs.
+
+M : On vient de me prendre
+    mon idée devant moi,
+    Sans crime, sans émoi,
+    Ils sourient tendrement
+    en me bouffant les doigts,
+    Avec des mots si doux
+    qu'on sent même pas le froid.
+
+M : ...
+
+M : C'est pas grave.
+
+(didascalie) (C'est grave.)
+
+EFFET : ambigu, indifférencié. On doit deviner qui parle au rythme et au
+ton. Pour le lecteur, ça demande un vrai effort de suivi. Au plateau, le
+corps de l'acteur·ice fait le travail. L'indifférenciation est la thèse.
+
+
+-------------------------------------------------------------------------------
+VERSION 1 — OPTION 1 : ASYMÉTRIE (elle = M, eux = var1/var2/var3)
+-------------------------------------------------------------------------------
+
+M : En AG j'ai parlé,
+    j'avais préparé mes mots,
+    La merde sur le sol,
+    les asticots la merde en bocaux,
+    Que je suis seule à frotter
+    et que personne ne voit,
+    Dans l'horizontalité
+    c'est moi qui gratte le bois.
+
+var1 : Merci pour ton partage,
+       c'est courageux, vraiment.
+       Quelqu'un veut rebondir ?
+
+var2 : Ça rejoint un truc lu
+       sur la charge mentale,
+       Faudrait un tableau clair.
+       J'avais proposé ça
+       y a trois mois d'ailleurs.
+
+var3 : Ah oui c'est vrai, c'est var2
+       qui avait eu l'idée d'ailleurs.
+
+M : On vient de me prendre
+    mon idée devant moi,
+    Sans crime, sans émoi,
+    Ils sourient tendrement
+    en me bouffant les doigts,
+    Avec des mots si doux
+    qu'on sent même pas le froid.
+
+M : ...
+
+M : C'est pas grave.
+
+(didascalie) (C'est grave.)
+
+EFFET : le vol devient LISIBLE. var3 crédite var2 d'une idée qui appartient
+à M. Son nom n'apparaît nulle part. Elle est niée formellement, pas
+seulement thématiquement. La protagoniste garde le statut de sujet (M,
+lettre habitée) pendant que les autres deviennent des instances
+interchangeables d'une boucle.
+GAIN : clarté dramatique, politique du nommage explicite.
+PERTE : l'ambiguïté du "M" collectif (elle est aussi eux déjà) disparaît.
+Le basculement final "elle devient var-n+1" devient plus schématique.
+
+
+-------------------------------------------------------------------------------
+VERSION 2 — OPTION 2 : SYMÉTRIE RADICALE (tout en var, code affiché)
+-------------------------------------------------------------------------------
+
+[écran affiche : AG.start(); var_self = new ZADiste("M")]
+
+var_self : En AG j'ai parlé,
+           j'avais préparé mes mots,
+           La merde sur le sol,
+           les asticots la merde en bocaux,
+           Que je suis seule à frotter
+           et que personne ne voit,
+           Dans l'horizontalité
+           c'est moi qui gratte le bois.
+
+var1.respond(var_self) :
+    Merci pour ton partage,
+    c'est courageux, vraiment.
+    Quelqu'un veut rebondir ?
+
+var2.rebounds() :
+    Ça rejoint un truc lu
+    sur la charge mentale,
+    Faudrait un tableau clair.
+    J'avais proposé ça
+    y a trois mois d'ailleurs.
+
+var3.credits(var2) :
+    Ah oui c'est vrai, c'est var2
+    qui avait eu l'idée d'ailleurs.
+
+var_self.internal :
+    On vient de me prendre
+    mon idée devant moi,
+    Sans crime, sans émoi,
+    Ils sourient tendrement
+    en me bouffant les doigts,
+    Avec des mots si doux
+    qu'on sent même pas le froid.
+
+var_self : ...
+
+var_self : C'est pas grave.
+
+[assertion failed : "C'est grave."]
+
+EFFET : la violence du dispositif est maximale. L'AG devient une fonction
+qui tourne. Elle n'est plus "M" — elle est var_self, un objet interrogeant
+son propre état. L'écran théâtralise le code.
+GAIN : cohérence totale interface / texte. Esthétique radicale, presse
+numérique garantie.
+PERTE : la langue médiévisante (losengier, oncques, parbleu) devient
+dissonante dans ce cadre code — il faut soit la supprimer, soit assumer
+le contraste maximum. Le public non-geek décroche. Certains lecteurs
+verront un tic formel 2010.
+
+
+-------------------------------------------------------------------------------
+VERDICT DU TEST (à confirmer à la lecture)
+-------------------------------------------------------------------------------
+
+- VERSION 0 (original) : tient par l'indifférenciation. Force au plateau,
+  fragilité à la page. Exige un·e metteur·e en scène fort·e.
+
+- VERSION 1 (asymétrie) : RECOMMANDÉE. Gain de lisibilité dramatique sans
+  perdre la langue. Le vol de l'idée devient physiquement visible. Arc de
+  la protagoniste plus clair : elle est "M" jusqu'à ce qu'elle devienne
+  instance. La bascule finale peut littéralement être écrite
+    M : (silence)
+    var-n+1 : (premier mot de M après sa transformation)
+  C'est une image de scène puissante.
+
+- VERSION 2 (symétrie radicale) : cohérente, risquée. À réserver à une
+  version "installation" ou "performance code" séparée. Peut-être la bonne
+  formule pour la version en ligne — tandis que la version scénique
+  garderait l'asymétrie de V1.
+
+PROPOSITION : tester les deux en lecture, à voix haute, avec deux lecteurs
+différents. Enregistrer. Décider après écoute, pas après réflexion.
+
+===============================================================================
+                              FIN DU TEST
+===============================================================================

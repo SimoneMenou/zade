@@ -1,0 +1,386 @@
+/* ===================================
+   MINDER — DA Rock'n Love
+   fond noir, accent rose, Georgia,
+   mots révélés au scroll.
+   =================================== */
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* fix : certains navigateurs (Firefox) n'imposent pas !important sur [hidden],
+   et les sections .m-intro / .m-outro / .m-loop-popup ont un display:flex
+   qui surcharge. Cette règle remet l'ordre. */
+[hidden] { display: none !important; }
+
+html, body {
+  background: #0f0f0f;
+  color: #f2f2f2;
+  font-family: "Georgia", serif;
+  min-height: 100vh;
+}
+
+body { padding-bottom: 120px; }
+
+/* ============ HEADER ============ */
+
+.m-header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  padding: 24px 40px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background: linear-gradient(180deg, #0f0f0f 70%, rgba(15,15,15,0));
+  z-index: 20;
+}
+
+.m-back {
+  color: #b784a7;
+  text-decoration: none;
+  font-size: 1.4rem;
+  line-height: 1;
+  padding: 4px 10px;
+  border: 1px solid transparent;
+  transition: border-color 0.2s;
+}
+.m-back:hover { border-color: #b784a7; }
+
+.m-header h1 {
+  color: #b784a7;
+  font-size: 1rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  font-weight: normal;
+}
+
+/* ============ INTRO ============ */
+
+.m-intro {
+  min-height: 100vh;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 140px 40px 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.m-narrator {
+  font-size: clamp(1.1rem, 2vw, 1.4rem);
+  line-height: 1.6;
+  color: #f2f2f2;
+}
+
+.m-narrator em {
+  color: #b784a7;
+  font-style: italic;
+}
+
+.m-narrator--small {
+  font-size: 0.95rem;
+  color: #888;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.m-filter {
+  border: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.m-filter legend {
+  font-size: 0.75rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #b784a7;
+  margin-bottom: 14px;
+}
+
+.m-filter label {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  padding: 8px 0;
+  font-size: 1.1rem;
+  color: #ccc;
+  transition: color 0.2s;
+}
+.m-filter label:hover { color: #fff; }
+
+.m-filter input[type="radio"] {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border: 1px solid #b784a7;
+  border-radius: 50%;
+  cursor: pointer;
+  position: relative;
+  flex-shrink: 0;
+}
+.m-filter input[type="radio"]:checked::after {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  background: #b784a7;
+  border-radius: 50%;
+}
+
+.m-start {
+  align-self: flex-start;
+  background: none;
+  border: 1px solid #b784a7;
+  color: #b784a7;
+  padding: 14px 34px;
+  font-family: "Georgia", serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.m-start:not(:disabled):hover {
+  background: #b784a7;
+  color: #0f0f0f;
+}
+.m-start:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+/* ============ FEED ============ */
+
+.m-feed {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 140px 40px 40px;
+}
+
+.m-card {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+
+.m-card-meta {
+  font-size: 0.7rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.m-card-memorial {
+  font-size: 0.7rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #666;
+  margin-bottom: 14px;
+}
+
+.m-card-name {
+  font-size: clamp(2rem, 5vw, 3.8rem);
+  line-height: 1.1;
+  color: #b784a7;
+  margin-bottom: 10px;
+  font-weight: normal;
+}
+
+.m-card-timestamp {
+  font-style: italic;
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 32px;
+}
+
+.m-card-text {
+  font-size: clamp(1.3rem, 2.5vw, 2rem);
+  line-height: 1.5;
+  color: #f2f2f2;
+}
+
+.m-card-text .line {
+  display: block;
+  margin-bottom: 0.3em;
+}
+
+.m-card-text .word {
+  display: inline-block;
+  margin-right: 0.25em;
+  opacity: 0.12;
+  transition: opacity 0.3s ease;
+}
+.m-card-text .word.lit { opacity: 1; }
+
+.m-card-actions {
+  margin-top: 46px;
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.m-card-actions.visible { opacity: 1; }
+
+.m-action {
+  background: none;
+  border: 1px solid rgba(183, 132, 167,0.4);
+  color: #f2f2f2;
+  padding: 12px 24px;
+  font-family: "Georgia", serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+.m-action:hover {
+  border-color: #b784a7;
+  background: rgba(183, 132, 167,0.1);
+}
+.m-action--match:hover { color: #b784a7; }
+.m-action--stop { color: #888; border-color: rgba(255,255,255,0.08); }
+.m-action--stop:hover { border-color: #888; color: #fff; }
+
+.m-card.taken .m-action { opacity: 0.3; pointer-events: none; }
+
+.m-card-tag {
+  margin-top: 22px;
+  font-style: italic;
+  font-size: 0.9rem;
+  color: #666;
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+.m-card-tag.visible { opacity: 1; }
+
+/* ============ LOSENGIER ============ */
+
+.m-card--losengier .m-card-name {
+  color: #888;
+  font-style: italic;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  letter-spacing: 0.1em;
+}
+.m-card--losengier .m-card-photo {
+  width: 160px;
+  height: 160px;
+  margin-bottom: 24px;
+  background: radial-gradient(circle at 30% 30%, #3a3a3a, #0f0f0f);
+  filter: blur(10px);
+  border-radius: 50%;
+  opacity: 0.6;
+}
+.m-card--losengier .m-card-text {
+  font-style: italic;
+  font-size: clamp(1.4rem, 3vw, 2.4rem);
+  color: #f2f2f2;
+}
+.m-card--losengier {
+  background: radial-gradient(ellipse at center, rgba(183, 132, 167,0.04), transparent 70%);
+}
+
+/* ============ COMMENTAIRE FANTÔME ============ */
+
+.m-card-comment {
+  margin-top: 28px;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #555;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+}
+
+/* ============ POPUP FIN DE BOUCLE ============ */
+
+.m-loop-popup {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 15, 15, 0.94);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+  padding: 24px;
+}
+
+.m-loop-card {
+  max-width: 480px;
+  width: 100%;
+  text-align: center;
+}
+
+.m-loop-text {
+  font-size: clamp(1.2rem, 2.4vw, 1.6rem);
+  line-height: 1.7;
+  color: #f2f2f2;
+  margin-bottom: 36px;
+}
+
+.m-loop-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.m-loop-actions .m-action {
+  text-align: center;
+  width: 100%;
+}
+
+/* ============ NARRATEUR INLINE ============ */
+
+.m-narration {
+  padding: 60px 0 40px;
+  color: #b784a7;
+  font-style: italic;
+  font-size: 1rem;
+  letter-spacing: 0.05em;
+  line-height: 1.7;
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+.m-narration.visible { opacity: 0.8; }
+
+/* ============ OUTRO ============ */
+
+.m-outro {
+  min-height: 100vh;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 160px 40px 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  justify-content: center;
+}
+
+.m-outro-text {
+  font-size: clamp(1.2rem, 2.4vw, 1.8rem);
+  line-height: 1.6;
+  color: #f2f2f2;
+  white-space: pre-line;
+}
+
+.m-outro-choices {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+/* ============ RESPONSIVE ============ */
+
+@media (max-width: 600px) {
+  .m-header { padding: 18px 20px; }
+  .m-intro, .m-feed, .m-outro { padding-left: 24px; padding-right: 24px; }
+  .m-intro { padding-top: 110px; }
+  .m-feed { padding-top: 120px; }
+  .m-card { min-height: 85vh; padding: 40px 0; }
+  .m-card-actions { flex-direction: column; align-items: stretch; }
+  .m-action { text-align: center; }
+}

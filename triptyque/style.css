@@ -1,0 +1,163 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #0a0a0a;
+  color: #e8e8e8;
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 80px 40px 60px;
+}
+
+.tri-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.tri-eyebrow {
+  font-size: 0.7rem;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: #1e3a8a;
+  margin-bottom: 18px;
+}
+
+.tri-header h1 {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+
+.tri-subtitle {
+  color: #888;
+  font-size: 0.9rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.tri-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(240px, 320px));
+  gap: 28px;
+  width: 100%;
+  max-width: 1100px;
+}
+
+.tri-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 44px 32px 36px;
+  background: none;
+  border: 1px solid rgba(255,255,255,0.1);
+  color: #e8e8e8;
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color 0.3s ease, transform 0.3s ease, background 0.3s ease;
+  min-height: 280px;
+}
+
+.tri-card:hover {
+  transform: translateY(-5px);
+}
+
+.tri-num {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 2.2rem;
+  color: #555;
+  line-height: 1;
+}
+
+.tri-name {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 1.6rem;
+  line-height: 1.1;
+}
+
+.tri-tag {
+  font-size: 0.7rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: #888;
+}
+
+.tri-desc {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 0.95rem;
+  color: #bdbdbd;
+  margin-top: auto;
+  line-height: 1.5;
+}
+
+/* — DA I : La Zade — ROUGE (sang) — */
+.tri-card--zade:hover {
+  border-color: #d11f2f;
+}
+.tri-card--zade:hover .tri-num { color: #d11f2f; }
+
+/* — DA II : Encore — MAUVE (mauveine de Perkin, demi-deuil) — */
+.tri-card--minder {
+  font-family: 'Georgia', serif;
+  background: rgba(183, 132, 167, 0.08);
+  border-color: rgba(183, 132, 167, 0.18);
+}
+.tri-card--minder .tri-num,
+.tri-card--minder .tri-name,
+.tri-card--minder .tri-desc {
+  font-family: 'Georgia', serif;
+  font-style: normal;
+}
+.tri-card--minder .tri-num { color: rgba(183, 132, 167, 0.4); }
+.tri-card--minder .tri-tag { color: rgba(183, 132, 167, 0.5); }
+.tri-card--minder .tri-name {
+  color: #b784a7;
+  letter-spacing: 0.02em;
+  animation: tri-encore-pulse 1.43s ease-in-out infinite;
+}
+.tri-card--minder:hover {
+  border-color: #b784a7;
+  background: rgba(183, 132, 167, 0.14);
+}
+.tri-card--minder:hover .tri-num { color: #b784a7; }
+
+@keyframes tri-encore-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+/* — DA III : Poison — BLEU (audition, procès-verbal, encre officielle) — */
+.tri-card--poison .tri-tag {
+  color: rgba(30, 58, 138, 0.5);
+  letter-spacing: 0.18em;
+}
+.tri-card--poison .tri-num {
+  color: rgba(30, 58, 138, 0.5);
+}
+.tri-card--poison:hover {
+  border-color: #1e3a8a;
+  background: rgba(30, 58, 138, 0.08);
+}
+.tri-card--poison:hover .tri-num,
+.tri-card--poison:hover .tri-tag { color: #1e3a8a; }
+
+.tri-card--soon .tri-tag {
+  color: #c89b4f;
+}
+
+@media (max-width: 900px) {
+  .tri-grid {
+    grid-template-columns: 1fr;
+    max-width: 440px;
+  }
+  body { padding: 48px 24px; }
+  .tri-header { margin-bottom: 48px; }
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minder Surprise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="m-header">
+    <a class="m-back" href="../triptyque/index.html">&#8592;</a>
+    <h1>Minder</h1>
+  </header>
+
+  <!-- ÉCRAN D'ACCUEIL -->
+  <section id="intro" class="m-intro">
+    <p class="m-narrator">
+      Encore.<br>
+      Moins que rien c'est toujours ça !<br>
+      <em>On te montrera ce qu'on a.</em>
+    </p>
+
+    <button id="start-btn" class="m-start">Recommencer</button>
+  </section>
+
+  <!-- FEED PROFILS -->
+  <section id="feed" class="m-feed" hidden></section>
+
+  <!-- FIN -->
+  <section id="outro" class="m-outro" hidden>
+    <p class="m-outro-text"></p>
+    <div class="m-outro-choices"></div>
+  </section>
+
+  <!-- POPUP DE FIN DE PREMIÈRE BOUCLE -->
+  <section id="loop-popup" class="m-loop-popup" hidden>
+    <div class="m-loop-card">
+      <p class="m-loop-text">
+        Tu arrives au bout du fil.<br>
+        La base se réécrit. Les morts reviennent.
+      </p>
+      <div class="m-loop-actions">
+        <button id="loop-continue" class="m-action">Continuer</button>
+        <button id="loop-stop" class="m-action m-action--stop">Arrêter</button>
+        <button id="loop-zade" class="m-action">Sortir boire un verre</button>
+        <button id="loop-poison" class="m-action">Aller témoigner</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

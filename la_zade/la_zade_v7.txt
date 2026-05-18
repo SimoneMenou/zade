@@ -1,0 +1,1042 @@
+ÉVIDÉE
+======
+V7 — basée sur script_v2.js
+Personnages : M, M, M, M, M — et LE CHIEN (voix du Chœur)
+
+
+LE CHIEN :
+J'étais déjà là avant elle.
+J'ai senti l'odeur avant qu'elle arrive.
+Le sang qui va couler
+sent pareil que le sang qui a coulé.
+Je suis attaché au poteau.
+Je compte.
+Je sais combien ils sont.
+Je sais combien ils seront.
+
+
+        (Ceci est l'histoire d'une jeune femme
+        qu'on a très bien reçue.
+        Il y avait des fleurs fraîches dans sa chambre.
+        Le petit-déjeuner était sans gluten.
+        Tout le monde a été d'une grande bienveillance.
+        Personne n'a remarqué qu'elle était morte.)
+
+
+========================================
+BLOC 1 — L'ARRIVÉE
+========================================
+
+--- JOUR 0. AVANT ---
+
+        (Un bar de périphérie. Dernier verre.
+        Il entre en souriant comme un voisin.
+        Il appelle la barmaid par son prénom.
+        Il ne vit pas dans le quartier.)
+
+M :
+Le bar allait fermer,
+abandonner et seule,
+Sous le cuir de ma veste,
+une peau une veste douce,
+Douce comme un cercueil,
+cercueil fleuri d'amour,
+Mots glissés dans l'oreille,
+l'oreille d'une morte
+Inconsciente d'être morte,
+morte d'avoir dit oui,
+
+M:
+Oui je veux bien te suivre,
+losengier qui sourit,
+
+Chien : 
+Sourit pour mieux l'emmener,
+l'emmener loin d'ici, 
+
+M :
+L'amour qui vit en toi
+j'm'en vais le gaslighter.
+C'est pas du love bombing
+c'est ma façon d'aimer.
+Pas d'la manipulation,
+c'est de la transparence,
+J'suis poly, j'suis honnête,
+c'est toi qui crée la souffrance.
+
+
+--- JOUR 0. LE PIÈGE ---
+
+        (Dans sa voiture , aprés la fermeture.
+        Il a mis un plaid propre sur le siège passager.
+        Il a pensé à tout. Il sourit.
+        Elle saigne depuis ce matin.
+        Il le sent. )
+
+M :
+C'est une bien triste île
+ou je vais sans colère,
+Envers du paradis,
+point d'amour que l'enfer.
+
+
+--- JOUR 1. ARRIVÉE À LA ZAD ---
+
+        (Aube grise. Ferme au bout d'un chemin de boue.
+        Cinq silhouettes attendent debout 
+        On a fait la chambre. On a changé les draps.
+        on lui ouvre les bras
+        On tend un bol de riz tiède.
+        En s'asseyant elle tache la chaise.
+        Quelqu'un dit "c'est ok " en souriant.
+        Personne ne regarde la chaise. Pas encore.)
+
+M :
+Bienvenue.
+comme tu es détruite.
+On t'a fait un lit.
+On t'a fait du riz.
+Tu es notre déconstruite.
+on te valide.
+On t'a trouvé une place.
+Rescapée.
+On va te sauver la face.
+
+M :
+Ce sont des rebelles,
+des vieux gamins, des vides poubelles,
+Des fils de rien, des fils de chiches,
+des chiens, des pue-la-pisse,
+Un ost de papelards
+qui jouent les sentinelles,
+Un parlement de goules
+avec des bouts de ficelles.
+
+
+--- JOUR 1. LES M SE PRÉSENTENT ---
+
+        (Ils parlent toustes en même temps
+        mais jamais l'un sur l'autre.
+        C'est une chorégraphie. Ils l'ont déjà faite à d'autres!)
+
+M :
+C'est marrant une meuf
+comme toi dans le lot.
+Presque tout le monde
+se ressemble ici,
+n'y voit rien d'incisif
+On est très inclusif,
+
+M :
+Oh femme magique, magie nwar,
+être fantastique, viens t'asseoir...
+
+M :
+Ça sent la merde, excuse,
+c'est le compost qui porte.
+Tu es toute pâle, entres !
+T'as faim ? T'es safe ici,
+tiens mange donc un cafard.
+C'est plein de protéines
+
+
+T'as les mains froides dis donc,
+t'as dormi dans le car ? 
+
+M :
+C'est quoi ce bail ? 
+
+M :
+Point de chiens mais des loups,
+trompeur jamais domptés,
+Self-sustain en la forêt,
+never gentrified.
+
+
+--- CHOIX 1 ---
+
+        (Elle croit qu'elle a le choix.
+        La porte est à six mètres.
+        Ses clés sont dans sa veste.
+        Sa veste est sur un cintre,
+        dans une chambre où elle n'est pas encore allée.)
+
+[ Rester et observer ]
+[ Demander à partir ]
+[ Jouer le jeu ]
+
+
+--- BRANCHE : Observer ---
+
+M : 
+Je suis pas venue ici
+pour souffrir, c'est okay !
+Ethnographie du woke,
+ma vie c'est de la merde. 
+J'aime pas les préjugés
+mais là ça débordait.
+
+→ goto LE CHIEN
+
+
+--- BRANCHE : Partir ---
+
+M :
+Je veux rentrer.
+
+M :
+T'es dans un safe space,
+la zad va point faillir.
+Elle va te protéger,
+ici nul peut souffrir,
+T'es notre invitée,
+dans ce lieu déconstruit,
+Tu vas pouvoir heal-er.
+
+M :
+J'ai dit je veux rentrer.
+→ goto LE CHIEN
+
+
+--- BRANCHE : Jouer le jeu --- 
+
+M :
+Ni froid ni peur,
+je veux leurs cœurs en sang,
+J'attends demain
+comme personne ne l'attend.
+
+→ goto LE CHIEN
+
+
+LE CHIEN :
+Elle a choisi. Elle n'a pas choisi.
+La porte était à six mètres.
+Maintenant y'a plus de porte.
+REste une chaise un tabouret et ma corde.
+
+
+========================================
+BLOC 2 — LA FAIM QUI MONTE
+========================================
+
+--- JOUR 2. VISITE DE LA ZAD ---
+
+        (Verrière fêlée. Odeur de tofu et de serpillière propre.
+        Une M la suit à deux pas derrière,
+        un chiffon à la main. "Juste au cas où."
+        Le sourire reste plus longtemps que nécessaire.
+        Elle laisse une trace rouge sur le plancher.
+        La M essuie derrière.)
+
+M :
+Je passe un séjour
+chez les paumés bien nantis,
+Les dreadeux rentiers,
+fils de faux frère pourris !
+
+M :
+Au salon, six personnes
+dans leurs bleus de travail,
+L'un scroll sur son phone,
+deux jouent à la courte paille.
+
+M :
+C'est pas vraiment la fête,
+ça pue dans toute la pièce.
+Sur la table des restes,
+sur le plancher la laisse
+D'un truc vivant recueilli en manif,
+sur le plancher la saleté des calsif.
+
+M :
+V'la le dessert les gens —
+faut dire les gens, pas les gars,
+C'est genré « les gars »,
+ici on fait gaffe à ça !
+Jus de chiotte et du flan d'avant-guerre,
+fermenté, militant,
+C'est bon pour l'intestin
+et pour l'environnement.
+
+M :
+Je les regarde l'air gênée,
+suis-je en train de rêver,
+Rêver est impossible
+quand on est déjà mort...
+J'ai cette faim qui monte
+j'ai ce démon qui mord.
+
+
+--- JOUR 2. LA HALLE ---
+
+M :
+Bonjour , ça fait deux jours et 
+j'aimerais me changer 
+
+M :
+Traverse la verrière,
+enjambe les travaux,
+Un meuble rempli de poussière,
+un amas de mégots,
+Dépasse la petite porte,
+le tofu en saumure,
+Les tampons de confiture,
+les poules sont en free range,
+Tu pourrais te blesser,
+là où l'on chie on mange.
+C'est là notre vérité.
+
+
+--- JOUR 2. LA FENÊTRE ---
+
+        (Par la vitre de la cuisine on voit les autres maisons sur les collines.
+        Dans chacune, des gens qui vivent entre eux.
+        Des portes qui ne s'ouvrent plus.
+        Les M commentent, un par un, en faisant la vaisselle.
+        Ils parlent d'elles comme on parle
+        de voisines qu'on méprise depuis trop longtemps
+        pour se souvenir pourquoi.)
+
+M :
+Là-bas tu vois, sur la colline,
+c'est les wendy. Blanches tresses et nouveau-nés,
+Elles te feraient du bouillon
+puis te feraient accoucher,
+adepte de tante rouge de saigné au claire de lune 
+qu'en s'en vient l'aube doré la couleur ell n'en ont qu'une,
+
+elles gardent leurs maris propres
+Avec des mains de femme
+qui pardonnent aux salopes , qui pleurent les fleurs qui se fanent.
+
+        (Évidée note silencieusement
+        que personne ici ne l'a écoutée non plus.)
+
+M :
+Et plus bas dans le bois, 
+Ceux qui font des solstices,
+qui distribue des pains 
+comme les geules qu'ils pétrissent . 
+Chez eux on te sert le vin
+en te demandant d'où tu viens
+si t'en viens de loin 
+il faudra tourner les talons 
+pour pas finir les pieds devant 
+devant la cheminée du salon 
+
+M :
+Et puis faut pas oublier
+les désaxés du bas,
+De tout bord, toute farine,
+qui s'arment dans le noir. 
+lover du design thinking
+
+tech-fous, suprémacistes,
+l'apocalypse en SaaS,
+Aucune machine n'y ressistent.
+
+Chacun sa fin du monde,
+chacun court a sa perte 
+chacun sa bête immonde 
+Chacun son petit bunker,
+chacun son petit siège.
+
+Ils pensent qu'on est le diable,
+Ils veulent detruire ce monde
+ILs pensent que nous sommes bêtes, 
+on les évite, on les guette.
+
+on va pas vers ces gens 
+ça sert a rien de leur parlé 
+
+Chacun son apocalypse,
+chacun son bout de pré.
+
+M :
+Et tout en haut, la maison blanche.
+On sait pas qui vit là.
+Ça sent rien.
+Ils descendent au marché
+en tong et en Patagonia, 
+
+Il ne mange que les data 
+IL ne mange que les récit 
+
+Ils ne clignent pas des yeux.
+ILs pausent juste des questions 
+reparte comme il viennent une fois que pour eux c'est bon ... 
+
+M :
+(silence)
+J'ai pas dit on est parfaits.
+J'ai dit : eux c'est pire.
+
+        (Elle ne répond pas.
+        Elle a compris quelque chose
+        qu'elle ne dira à personne.
+        Que toutes ces maisons
+        sur toutes ces collines
+        font le même bruit quand elles mangent.)
+
+
+
+
+        (Un chien traîne dans la cour.
+        Il pue. Il boite. Du sang séché sur le poitrail.
+        Attaché à un poteau avec une corde pourrie.
+        Il demande rien. Il regarde le carrefour.)
+
+M :
+Tu sais , en AG on a parlé de toi, 
+c'était chouette,
+T'es pas un token,
+t'es un cadeau, un emblème.
+
+M :
+Un emblème.
+
+        (Je me suis coupée au couteau. je coupais les asticots pendant qu'il me parlais
+        Rien n'a coulé.)
+
+
+--- JOUR 7. ---
+
+M :
+Je compte mes gestes
+comme on compte les perles,
+J'ai faim...
+Ils me tendent la parole,
+je dis rien,
+Je suis comme ce chien en laisse,
+Je prends la parole, je m'étouffe,
+ils appellent ça la liesse.
+
+M :
+Tu veux en parler ?
+
+M :
+Non.
+
+M :
+C'est normal.
+
+
+--- JOUR 12. ---
+
+        (Ils baisent les chiens
+        et bouffent les chattes.
+        C'est littéral. C'est vraiment des chats.
+        Sauf celui-là. Lui ils le touchent pas.
+        Il est pas déconstruit.)
+
+        (Ma peau a changé de couleur.
+        Personne n'a remarqué.)
+
+
+--- JOUR 19. ---
+
+        (Le chien dort à côté d'elle.
+        C'est le seul.)
+
+M :
+En cercle de parole
+on a parlé de la charge
+Des personnes comme elle
+dans les espaces comme nous,
+C'était hyper fort,
+j'ai pleuré, pleure c'est bon pour ielles,
+On avance, on avance,
+on avance entre nous, sans elle.
+
+
+--- JOUR 22. ---
+
+        (Je ne sens plus mes doigts.
+        Ça devrait m'inquiéter.)
+
+M :
+J'étais à la cuisine.
+Quelqu'un devait finir la vaisselle.
+On parle de ma peau
+pendant que je cure les gamelles.
+
+M :
+Merci.
+
+        (Personne ne répond.)
+
+
+--- JOUR 25. ---
+
+        (Elle ne dort plus.
+        Elle suit le chien dans la cour la nuit.
+        Elle ne cligne plus des yeux.)
+
+
+LE CHIEN :
+Parler ou se taire.
+Le sang coule pareil.
+Elle lèvera la main. Ou pas.
+Ça ne changera rien de ce que je sais.
+
+
+--- CHOIX 2 (faux choix) ---
+[ Se taire ]
+[ Parler ]
+
+M :
+Tu pourrais témoigner
+au prochain cercle, ton vécu,
+Ce que ça fait d'être toi
+dans un espace comme ça,
+C'est important qu'on entende ça,
+pas comme porte-parole,
+Juste ton ressenti, à toi,
+ton vécu, ta place.
+
+M :
+Mon ressenti à moi
+c'est que l'eau est marron,
+Que vous janglez comme des patrons,
+qu'il n'y a pas d'âmes qui vivent,
+Que des idées vagues qui gisent
+dans vos culs bordés de nouilles,
+Et vous criez au nom
+de ceux que vous voulez sauver,
+Parbleu quelle ambition,
+quelle manque d'humilité.
+
+M :
+Faut qu'on parle de ton impact,
+de ta colère.
+Pas violent-violent mais
+comment dire, la manière.
+
+M :
+C'est pas un reproche hein.
+C'est du care.
+
+M :
+Tout le monde.
+Le mot qui efface.
+Vos mots, la mer à boire,
+vos mots sont à vomir,
+Si je n'étais pas déjà morte
+je préférerais mourir.
+
+
+--- JOUR 27. L'IDÉE VOLÉE ---
+
+M :
+En AG j'ai parlé,
+j'avais préparé mes mots,
+La merde sur le sol,
+les asticots la merde en bocaux,
+Que je suis seule à frotter
+et que personne ne voit,
+Dans l'horizontalité
+c'est moi qui gratte le bois.
+
+M :
+Merci pour ton partage,
+c'est courageux, vraiment.
+Quelqu'un veut rebondir ?
+
+M :
+Ça rejoint un truc lu
+sur la charge mentale,
+Faudrait un tableau clair.
+J'avais proposé ça
+y a trois mois d'ailleurs.
+
+M :
+Ah oui c'est vrai, c'est M
+qui avait eu l'idée d'ailleurs.
+
+M :
+On vient de me prendre
+mon idée devant moi,
+Sans crime, sans émoi,
+Ils sourient tendrement
+en me bouffant les doigts,
+Avec des mots si doux
+qu'on sent même pas le froid.
+
+M :
+...
+
+M :
+C'est pas grave.
+
+        (C'est grave.)
+
+
+--- JOUR 28. LE GLISSEMENT ---
+
+M :
+On me passe plus la parole,
+jamais premier,
+On me cherche plus du regard
+pour valider,
+Je suis le meuble choisi
+avec beaucoup de soin.
+
+M :
+Ça va toi ?
+
+M :
+Ça va.
+
+M :
+Cool.
+
+        (Il continue.
+        Il voulait pas la réponse.
+        Il voulait avoir posé la question.)
+
+M :
+On fait l'amour avec les chiens ce soir,
+tu viens ? Sans pression,
+C'est du partage,
+de la tendresse horizontale.
+
+M :
+Non.
+
+M :
+OK c'est valid.
+L'exclusivité c'est un construct.
+C'est pas un jugement
+c'est juste —
+
+M :
+J'ai dit non.
+
+        (Le lendemain en AG
+        quelqu'un évoque
+        « les personnes qui ont du mal
+        avec la déconstruction
+        des schémas relationnels normatifs ».
+        Personne ne la regarde.
+        Tout le monde sait.)
+
+
+--- JOUR 29. ---
+
+        (Mes ongles sont tombés ce matin.
+        J'ai pas eu mal.)
+
+
+--- CHOIX 3 (faux choix) ---
+[ Rester ]
+[ Partir ]
+
+        (Elle reste. Elle part. Elle reste.
+        Le choix ne change rien
+        parce que le choix n'existe pas.
+        La question n'a jamais été
+        de rester ou partir.
+        La question c'est ce qui reste d'elle
+        dans les deux cas.)
+
+
+LE CHIEN :
+Ce soir elle arrête d'être proie.
+Je l'ai vue tourner dans la cour.
+Je l'ai vue me ressembler.
+Demain, c'est elle qui tire sur la corde.
+
+
+--- JOUR 30. LA CONFRONTATION ---
+
+M :
+Tu restes ?
+
+M :
+...
+
+M :
+Tu restes.
+
+M :
+J'attendais une go
+que rien n'arrêterait,
+Ni la boue ni la merde,
+woke jusqu'à l'os, mais niet.
+T'es juste une NPC
+hétéro normée,
+Déshumanisée,
+on t'a accueillie on t'a bordée,
+On a voulu ta culture
+pour mieux se décorer.
+
+M :
+T'aurais voulu quoi,
+qu'on te laisse aux Wendy ?
+Chez les Gaulois du bois
+tu tenais pas trois nuits.
+Les désaxés du bas,
+eux, t'auraient pas parlé,
+Ils t'auraient mise en joue
+avant de demander.
+Nous au moins on t'a parlé.
+Nous au moins on a essayé.
+
+        (C'est vrai.
+        Ça ne change rien.
+        Elle le sait.
+        Elles aussi, dans leurs maisons,
+        ont essayé, à leur façon.
+        On essaie toujours.
+        C'est le mot qui ment.)
+
+M :
+Mais je rêve...
+
+M :
+Pourri gâté de la nature,
+pauvre créature !
+Tu fais bien montrer
+ta vraie allure, quelle ordure !
+Déconstruit sale faucul,
+juste le seum d'être delu,
+Avec vos anamnèses de salon,
+pour toi mes mains se taisent.
+Et parleront plus tard,
+quand je serai dans le car
+Il sera déjà trop tard...
+
+M :
+Ni végan ni herbivore,
+tu n'es qu'une carnivore !
+De la chair, c'est tout
+ce qui t'intéresse,
+Tu bouffes les cœurs
+et tu laisses les os en pièces.
+
+M :
+T'as même pas eu le cran
+de me le dire avant,
+Avant de montrer tes fesses
+devant tes militantesses !
+
+M :
+Je suis mon propre red flag,
+ma propre toxicité.
+J'aime plus me faire du mal,
+c'est ça ma vérité,
+Gentil garçon, allié,
+déconstruit de pacotille,
+Je suis le loup qui sourit
+et qui bouffe la famille.
+
+
+--- CHOIX FINAL ---
+[ Partir dignement ]
+[ Rester une nuit de plus ]
+
+
+--- BRANCHE : Partir dignement ---
+
+M :
+Que mon étoile noire me garde
+de ta saleté d'amour,
+De ton self-care en toc,
+de ton égo de gros lourd !
+Mets fin à ta bêtise,
+d'un peu de maturité
+Fais-moi donc la surprise.
+Vis-la, ta vérité !
+
+M :
+Toi seul te méprises,
+toi seul es le coupable.
+Assume ta couardise,
+fais preuve de courage,
+Aujourd'hui je m'en vais,
+j'unfollow ton image,
+J'ai mieux à faire
+que d'être la reine de ton cirque
+ton central personnage.
+
+M :
+Il ne s'agit point d'être seul
+ou mal accompagné.
+Oncques ne ferai le deuil
+de cette belle liberté.
+J'ai juré sur mon feed
+de ne jamais m'enfermer,
+Mon cœur cet open source,
+il ne peut être privé.
+
+→ goto DERNIER JOUR
+
+
+--- BRANCHE : Rester ---
+
+M :
+Elle est restée.
+Une nuit de plus.
+Et puis une semaine.
+Et puis un mois. Et puis.
+
+M :
+Elle a appris à manger
+le flan périmé,
+À dire « safe » et « valid »
+sans jamais questionner.
+À ne plus compter les nuits
+où il lui parlait comme à un chat.
+Elle a appris le jargon,
+les codes, les postures,
+Elle fait partie des murs,
+du papier peint qui se décolle.
+
+M :
+Et puis j'en ai eu marre.
+Je les déteste je les hais.
+Ils voulaient être refaits,
+ils ont eu ce qu'ils voulaient.
+Sauver le monde
+au lieu de sauver leur peau...
+
+→ goto DERNIER JOUR
+
+
+========================================
+JOUR 31. DERNIER JOUR
+========================================
+
+M :
+Le dernier jour arrive
+tel une bouffée d'air frais.
+C'est fait ! Ce n'est plus à faire,
+j'ai payé je suis refait.
+Je m'en vais dans cinq heures,
+mon sac est déjà prêt.
+
+
+--- MONOLOGUE À L'ARRÊT ---
+
+        (Elle s'est cassée à l'arrêt de bus.
+        Le chien est couché à ses pieds.
+        Du sang séché sur le poitrail du chien.
+        La corde est encore à son cou.
+        Elle parle seule.)
+
+M :
+Tu m'avais dit viens,
+tu m'avais dit c'est safe,
+Tu m'avais dit y a rien
+mais c'était que des lâches.
+T'es où maintenant ?
+Dans mon cœur je te bouffes
+avec tes mots de losengier.
+
+        (Silence.
+        Le silence dit :
+        « J'ai trouvé mieux, mieux qu'ici. »)
+
+M :
+Je te parle encore,
+c'est ça le plus pathétique,
+Je parle à ta photo
+comme à une relique.
+Mort Dieu que j'ai faim,
+mort Dieu que j'ai froid,
+Dieu comme j'aime ce chien.
+
+Il n'y a plus que lui et moi.
+
+        (Le silence dit :
+        « C'est pas du gaslighting,
+        c'est ma façon d'aimer. »)
+
+M :
+J'aurais dû le savoir,
+j'étais déjà cendre en montant dans le car,
+Tu m'as juste emmenée
+dans un plus beau cimetière,
+Avec un peu d'ego
+on peut toujours mieux faire.
+
+        (Elle déchire la photo.
+        Le chien mange les morceaux.
+        Elle sourit. Lui aussi.)
+
+
+--- JOUR 31. LE GORE ---
+
+M :
+Drôle d'atmosphère,
+sectaire, libertaire,
+
+J'ai mordu dans la zad
+comme on mord dans la chair,
+J'ai arraché leurs mots
+avec les gencives, amer.
+
+M :
+Un echo chamber à ciel ouvert,
+un safe space précaire,
+
+J'ai bouffé leurs discours,
+mâché leur bienveillance,
+Recraché leurs valeurs
+je l'ai gerbé en silence.
+
+M :
+Leurs valeurs ne m'ont point
+convaincue, c'est du théâtre,
+Ce ne sont pas des racistes,
+mais Dieu qu'ils sont cons !
+
+J'ai ouvert M en deux
+comme on ouvre un manifeste,
+Ses tripes de vaniteux
+pendaient comme une fête.
+
+M :
+Les vrais pouilleux sont ces chiches
+sans éducation,
+Filles et fils de rien
+jouent la révolution.
+
+J'ai arraché la langue
+de M qui parlait trop,
+De ses mots déconstruits
+j'en ai fait des lambeaux.
+
+M :
+Village aux maisonnettes,
+aux communautés,
+Braves gens honnêtes,
+familles recomposées,
+
+Noyé dans le kombucha,
+sa bouche pleine de terre,
+De compost et de bois
+me file le mal de mer.
+
+M :
+De la monnaie locale,
+des légumes en bocaux,
+De la matière fécale
+enfouie sous des copeaux,
+
+Du hashtag militant
+et du quinoa bio,
+Du marxisme TikTok
+et du vélo cargo.
+
+Il ne reste plus un mot.
+Tout est déconstruit.
+
+        (L'arrêt de bus.
+        Le même qu'au début.
+        Le même banc. Le même froid.
+        M est assise.
+        Du sang sous les ongles.
+        Des traces sur son col. Pas le sien.
+        Autour d'elle, les autres M gisent.
+        Bouches ouvertes. Yeux fixes.
+        Écrans encore allumés.
+        Personne ne bouge.
+        Personne ne respire.)
+
+        (M se regarde les mains.
+        Elles sont rouges.
+        Elles ne tremblent pas.)
+
+M :
+À l'arrêt, mal sapée,
+j'attends le car qui vient.
+Sur ma joue y'a de la boue,
+du sang,
+Des bouts de mâchoire,
+des bouts de bonne conscience,
+Du houmous et des dents,
+l'odeur de leur décence.
+Il m'a contaminée
+avec ses yeux de cons
+Que j'ai précieusement gardés.
+
+M :
+Je les ai dévorés
+de mes mots, de mes feux,
+J'ai tué toustes mes rêves
+je serai plus amoureuse
+Un par un, dans ce lieu.
+Leurs dreads trempées de rouge,
+c'est un charnier de lettres,
+Étalé, ouvert, je regarde par la fenêtre
+M est fendu en traître.
+
+M :
+Et moi ?
+Bouchère malgré moi.
+Dans cet abattoir tendre,
+je n'ai plus rien à vendre.
+J'ai leur goût dans la bouche,
+leur peau sous mes ongles,
+Leur amour solidaire
+me colle comme un furoncle
+Qu'on arrache en tirant,
+qu'on me traite de tyran !
+
+M :
+Les chattes qui restent
+les mangeront sans scrupule,
+Les chats ont pas de thèse,
+pas de safe space, pas de bulle,
+Ils bouffent ce qui reste
+sans cercle de parole,
+C'est la nature vraie
+pas leur mièvre farandole.
+
+
+LE CHIEN :
+Il y avait du sang sur ma laisse.
+Pas le mien.
+Le bus arrive.
+Elle monte. Je monte.
+Ailleurs, dans une autre cuisine,
+dans une autre maison sur une autre colline,
+quelqu'un met la table.
+On ne sait pas encore pour qui.
+
+
+--- LE BUS ---
+
+        (Elle se lève. Lentement.
+        Elle ne tremble pas.
+        Elle ne pleure pas.
+        Du sang sèche sur sa tempe.
+        Le chien est là. Il attend.
+        Elle défait la corde à son cou.
+        Il est libre.
+        Elle sourit
+        comme sourient les morts.)
+
+M :
+Le bus arrive enfin,
+je monte sans un bruit.
+Le chien monte avec moi,
+le seul qui m'a suivie.
+On me compare à Simone
+ou à Nakamura,
+Dans la ville de ce trou de cul
+où rien ne dura.
+Apart ce canis doux qu'avec moi j'emmena,
+J'avais aimé en vain,
+j'embrasserais la nuit.
+Les jours seront sans fin,
+tu mourras dans l'oubli.
+J'avais aimé en vain,
+je serais un zombie.
+
+        (La porte du bus se ferme.
+        Derrière, les chattes commencent à manger.)
+
+— FIN —

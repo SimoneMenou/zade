@@ -1,0 +1,457 @@
+MINDER SURPRISE — v2
+====================
+Scroll long (10 profils minimum peu importe le choix), écran d'accueil à deux axes,
+prénoms téléréalité, losengier planqué uniquement dans "les deux + tous",
+pont avec LA ZADE en fin de route longue.
+
+
+==============================
+ÉCRAN D'ACCUEIL
+==============================
+
+NARRATEUR :
+Minder. Appli de rencontre. Et d'amitié. Et d'autre chose.
+Dis-nous ce que tu veux. On triera pour toi.
+Enfin — pas vraiment. On te montrera ce qu'on a.
+
+  Tu es ici pour… ?
+    [ L'amour ]
+    [ L'amitié ]
+    [ Les deux ]
+
+  Et tu cherches… ?
+    [ Des hommes ]
+    [ Des femmes ]
+    [ Tous ]
+
+NARRATEUR :
+(Elle coche. Elle hésite. Elle recoche.
+Personne ne lui a jamais appris
+ce qu'elle cherchait vraiment.)
+
+
+==============================
+RÈGLE DE SCROLL
+==============================
+
+- Quelle que soit la combinaison, MINIMUM 10 profils affichés.
+- Le filtre est indicatif, l'algo déborde : profils "hors cible" affichés quand même, avec petite remarque sarcastique du NARRATEUR ("l'algo a ses raisons").
+- Après chaque profil : [ Matcher ] [ Continuer ] [ Arrêter ].
+- [ Arrêter ] réapparaît tous les 3-4 profils.
+- "Les deux + Tous" = version longue (28 profils) avec le LOSENGIER vers le 11-12e.
+
+
+==============================
+POOL DE PROFILS (tags)
+==============================
+Format : PRÉNOM | intent | gender | descriptif bref
+
+
+---------- ORIGINAUX RENOMMÉS (6) ----------
+
+SHAUNA | amour | F | clingy hétéro à 35 ans
+Une femme à 35 ans ça n'a plus toute la vie.
+Je recherche un amant, un mari à tout prix.
+
+Je ne suis pas violente, j'suis une dame sérieuse.
+Like si ça te chante, je suis un peu joueuse.
+
+---
+
+KELLY | amour | F | mariage fantasmé, folle douce
+On se fianceras dans le sud de l'Italie.
+Quand je t'épouserais, nous fonderons une famille.
+
+Nous irons en vacances, dans la maison de moman.
+Nous monterons à cheval, galoperons fièrement.
+
+---
+
+MAEVA | amour | F | chat Sardine
+Une fille de la campagne, devenue citadine ;
+J'aime boire le champagne accompagné d'sardines.
+
+Sardine c'est ma chatte que j'aime passionnément.
+Mais y'a de la place pour toi (elle signe) Ta jument...
+
+---
+
+LORENZO | amour | H | trompettiste renommé
+Trompetiste renommé, je suis grand musicien.
+Je sens que je te plais et là j'ai vraiment faim !
+
+J'ai pas le temps de draguer, j'serais en concert demain.
+Appelles moi si tu oses, je serais déjà en chemin.
+Pour que de toi je joue, jusqu'au petit matin.
+
+---
+
+TRESSIA | amour | F | scam caution prison
+Je m'appelle Tressia, je t'écris de la prison.
+Je sortirais bientôt sous certaine condition.
+
+J'ai besoin d'un mec honnête pour payer ma caution.
+D'un nom sur une sonnette, j'habite pas loin de Virton.
+
+---
+
+BENJAMIN | amour | H | RP sexuel, NPC rhétorique
+Pour qu'à toi j'm'intéresses, j'ai besoin de 2 choses :
+Que t'aimes le RP sexe et que tu sentes la rose.
+
+Je te donne ma recette pour rendre une femme heureuse.
+Un Homme, pas une omelette, une langue bien rappeuse.
+
+
+---------- NOUVEAUX DRAGUEURS (7) ----------
+
+DYLAN | amour | H | couple libre qui ment
+Je suis en couple libre, ma femme est au courant,
+Enfin presque, elle devine, on se parle rarement.
+Le samedi c'est pour elle, le mardi négociable,
+Si tu veux du sérieux on reste raisonnables.
+
+---
+
+GIUSEPPE | amour | H | "je suis pas raciste mais"
+Je suis pour la mixité, la vraie, pas celle du hasard,
+J'aime les filles de partout pourvu qu'elles soient d'ici.
+Mes potes sont tous divers, on rit jusqu'au mouchard,
+Mais défendre sa culture, c'est pas du racisme, merci.
+
+---
+
+NIKOLA | amour | H | crypto scam
+Entrepreneur alpha, Dubaï, Lisbonne, mindset,
+Trois exits, un mentor, un podcast en réserve.
+Call avant le restau, je screen ta bio, t'es nette ?
+Si t'as cinq mille à placer, je te rentre sur mon serveur.
+
+---
+
+STEVEN | amour | H | the beast, complexé banal
+Un mètre soixante-sept, on compense autrement,
+Ingénieur réseau, Tesla d'occasion récente,
+Plaque immatriculée THE BEAST, c'est humoristique,
+Je cherche une femme vraie, pas une vie mystique.
+
+---
+
+JAZZ | amour | F | positive people
+Gratitude, yoga, soleil et chai latte du matin,
+Je choisis mes vibes, j'évite les gens à chagrin.
+Si tu pleures trop souvent je risque de m'éloigner,
+Sois lumineux, reste-le, je reste à tes côtés.
+
+---
+
+KYLIAN | amour | H | nomade digital méprisant
+Bali, Tulum, Lisbonne, co-working, ceviche,
+Je bosse quatre heures par jour, je vis mieux que ton père.
+Mon passeport est plus riche que ton CDI friche,
+Viens avec moi ou reste, ton choix, sois fière.
+
+---
+
+THIBAULT | amour | H | collectionneur Playmobil
+Quarante-deux ans, Playmobil, collectionneur sérieux,
+Chaque pièce cataloguée, entretenue au mieux.
+Ma mère passe le vendredi pour le grand dépoussiérage,
+Je cherche une femme douce qui respecte ce partage.
+
+
+---------- MIX RÉALISTES (3) ----------
+
+GREG | amour | H | couple libre + the beast
+Greg, un mètre soixante-huit, ingénieur, j'assume,
+Marié depuis dix ans, en couple libre qui fume.
+L'égalité c'est joli mais ça marche pas vraiment,
+Chacun son mérite, moi j'ai les miens, franchement.
+
+Mardi ou samedi, selon ce que ma femme dit,
+Pas de drame à prévoir, c'est elle qui décide ici.
+
+---
+
+NABILLA | amour | F | nomade + positive people
+Nabilla, trente-et-un, nomade, yoga, cacao cérémoniel,
+Bali l'été, Lisbonne l'hiver, tout est rituel.
+Je cherche un partenaire aligné, lumineux, haut vibré,
+Si tu portes des blessures, reste chez toi, soigné.
+
+Si tu bosses en open-space ou si tu prends le métro,
+On parle pas la même langue, bon vent à toi, chapeau.
+
+---
+
+ANTHONY | amour | H | pas raciste mais + black pill
+Anthony, trente-six ans, informaticien, je parle cash,
+Je suis pas raciste, j'ai des statistiques, pas de clash.
+J'ai remarqué des choses, j'observe, je lis, je pense,
+Les femmes aujourd'hui veulent du top, c'est une évidence.
+
+Je cherche quelqu'un d'honnête, pas une militante en rut,
+Qui accepte les faits, pas les discours en chute.
+
+
+---------- LES NORMAUX (4) ----------
+
+JORDAN | amour | H | fatigué honnête
+Trente-quatre ans, un job, un vélo le dimanche,
+Deux femmes m'ont aimé puis ont pris la revanche.
+Je bosse, je rentre, je dors, je reprends mon chemin,
+Je suis là parce que seul, ça devient du chagrin.
+
+Si on se plaît tant mieux, sinon c'est pas la peine.
+On aura au moins bu un café, une semaine.
+
+---
+
+MÉLANIE | amour | F | divorcée deux gosses
+Trente-huit ans, deux enfants, un boulot qui assomme,
+Un ex parti l'an passé pour une plus jeune, c'est comme.
+Je cherche pas grand-chose, juste un peu de douceur,
+Un film au lit dimanche, un café, une heure.
+
+Je préviens, je suis crevée, pas de drame, pas d'éclat,
+Si tu cherches l'amour fou, passe au profil d'à côté.
+
+---
+
+NICO | amour | H | résigné honnête
+Quarante et un, divorcé, un chat, une cave pleine,
+Un fils que je vois peu, un métier qui me tienne.
+J'ai cru trois fois en l'amour, j'ai eu trois fois raison,
+Je n'attends plus grand-chose, juste une autre saison.
+
+Je ne promets pas la lune, je promets d'être là,
+Si tu crois à quelque chose, dis-le-moi, on verra.
+
+---
+
+LÉANA | amour | F | en deuil, décente
+Léana, vingt-neuf ans, job stable, petit studio,
+Mon père est mort en février, j'ai l'âme à zéro.
+Je sors pas trop souvent, mais je m'ennuie chez moi,
+Je voudrais qu'on se voie sans promesse, sans foi.
+
+Je réponds pas très vite, je suis fatiguée c'est tout,
+Si tu tiens trois semaines, peut-être qu'on se verra un coup.
+
+
+---------- BRANCHE FEMMES (4) ----------
+
+KIM | amour | F | copine de collège retrouvée
+Kim, trente-cinq, on s'est connues au collège, tu te souviens ?
+Match par hasard, j'étais la rouge, toi la silencieuse.
+J'ai pris cher, j'ai divorcé, aujourd'hui je cherche du léger,
+On se fait un verre ? Ça sera pas compliqué, pas de peur.
+
+Enfin — juste une question — t'es toujours en lien avec Lisa ?
+Moi je la déteste, dis-moi que non, ce serait une bise.
+
+---
+
+MILLA | amour | F | l'ex de l'ex
+Milla, trente-deux, on se connaît pas mais je t'ai vue,
+Chez Pablo, tu te souviens ? Tu lui plaisais, c'est rigolo.
+Je l'ai eu après toi, ça a duré six mois de trop,
+Aujourd'hui je le hais, on pourrait en parler, non ?
+
+Je suis plus attirée par les hommes depuis ce passage,
+Je cherche des femmes qui comprennent le ravage.
+
+---
+
+AURORE | amour | F | polyamoureuse à concept
+Aurore, quarante et un, polyamoureuse de cœur,
+Je cherche une compagnonne secondaire, pas en primeur.
+J'ai déjà deux partenaires, mais il y a de la place,
+On ferait un planning Google, très doux, très en grâce.
+
+Je t'envoie mes accords relationnels en PDF,
+Lis-les bien, c'est le socle, je veux pas d'embrouille, net.
+
+---
+
+SARAH-LOPEZ | amour | F | cherche un parent 2
+Sarah-Lopez, quarante-trois, deux garçons et un salaire,
+Mon ex est plus dans le coin, il a coupé le lien.
+Je cherche quelqu'un de stable pour reconstruire un foyer,
+J'ai besoin d'un parent deux, on partagera les bains.
+
+Pas de pression, enfin si, mais gentille, c'est pour eux,
+Si t'as pas fait d'enfants tu pourrais aimer les miens.
+
+
+---------- BRANCHE AMITIÉ (5) ----------
+
+ENZO | amitié | H | "potes mecs" un peu bizarre
+Enzo, vingt-neuf, ici pour me faire des amis mecs,
+Les filles c'est pas mon truc, enfin pas en amitié.
+Je cherche des gars pour poker, soirées, trucs d'hommes,
+Enfin si t'es une fille cool, pas fermée, on peut trier.
+
+J'organise des dîners, je serai le seul homme, t'as le vibe ?
+Ce sera marrant, rien de bizarre, promis, viens juste.
+
+---
+
+VANESSA | amitié | F | coach qui vend sa formation
+Vanessa, trente-six, je cherche des amies vraies,
+Des femmes qui s'élèvent, qui ont soif de renaître.
+Je suis coach en alignement, certifiée, reconnue,
+Si on se voit en café je t'offre ma roue du vécu.
+
+Sinon pour aller plus loin j'ai un programme à neuf-neuf-neuf,
+Douze semaines pour débloquer ce qui en toi se creuse.
+
+---
+
+BILEL | amitié | H | timide sincère, trop lourd
+Bilel, trente-deux, je viens d'arriver dans la ville,
+Je connais personne, j'avoue je suis un peu fragile.
+Je cherche des amis, des vrais, pour marcher le dimanche,
+Parler de livres, de films, rester lucide, franchement.
+
+Je suis pas du tout à la drague, promis, on se rassure,
+Enfin sauf si ça se passe bien, je suis ouvert, en vrai, dur.
+
+---
+
+KENDRA, AYEM, JESSICA | amitié | F | groupe lycéennes
+On est trois, on se connaît depuis le lycée, on s'adore.
+On cherche une quatrième pour le jeu de rôle qui stagne.
+Kendra fait la MJ, Ayem les snacks, Jessica gère les scores,
+Toi tu ferais quoi ? Il faut nous montrer la campagne.
+
+Premier essai samedi, maison de Kendra, on décide ensuite,
+Si le feeling passe on te garde, sinon on te remet.
+
+---
+
+BRYAN | amitié | H | "pote de sport" mais relou
+Bryan, vingt-sept, je cherche des potes pour courir,
+Des marathonien·nes motivé·es, pas là pour mourir.
+Cinq heures du matin trois fois la semaine, ça te parle ?
+Je note les perfs, j'organise les stages, je régule la foule.
+
+Si t'as un ventre mou ou si tu fais du jogging du dimanche,
+C'est pas pour moi, bonne chance, j'espère que ça te relance.
+
+
+---------- LE LOSENGIER (uniquement "les deux + tous") ----------
+
+(Pas de prénom affiché. Photo floue. Pas d'âge, pas de bio typique.
+Juste ce texte.)
+
+Je sais ce que tu vis, je lis dans tes silences,
+Je suis pas comme les autres — oui, je sais, on le dit d'avance.
+La différence c'est que moi, je vois vraiment.
+Viens, on parle ce soir. Pas d'appli, pas d'écran.
+Je connais un bar tranquille, tout près, tout simple.
+Tu peux partir quand tu veux.
+
+  [ Matcher ]    → bascule vers LA ZADE (bar, scène 1)
+  [ Continuer ]  → quelques profils absurdes puis conclusion
+  [ Arrêter ]    → conclusion directe
+
+
+==============================
+RÉPARTITION PAR ROUTE (minimum 10 profils chacune)
+==============================
+
+--- AMOUR + HOMMES (13 profils) ---
+LORENZO, BENJAMIN, DYLAN, GIUSEPPE, NIKOLA, STEVEN, KYLIAN, THIBAULT,
+GREG, ANTHONY, JORDAN, NICO + 1 femme hors-cible pour le gag algo (ex: JAZZ).
+
+--- AMOUR + FEMMES (11 profils) ---
+SHAUNA, KELLY, MAEVA, TRESSIA, JAZZ, NABILLA, MÉLANIE, LÉANA, KIM, MILLA,
+AURORE, SARAH-LOPEZ + 1 homme hors-cible (ex: JORDAN).
+
+--- AMOUR + TOUS (22 profils) ---
+Tout le bloc AMOUR sans losengier.
+
+--- AMITIÉ + HOMMES (10 profils, on réutilise + on glisse) ---
+ENZO, BILEL, BRYAN + remplir avec profils "amour" qui se présentent "ouvert
+à l'amitié aussi" — le NARRATEUR commente :
+"L'algo insiste : il y a pas assez de gens ici pour qu'on te laisse filtrer."
+
+--- AMITIÉ + FEMMES (10 profils) ---
+VANESSA, KENDRA-AYEM-JESSICA + remplir avec profils amour féminins ambigus
+(JAZZ, NABILLA, KIM) + gag algo.
+
+--- AMITIÉ + TOUS (12 profils) ---
+Mix intégral amitié + quelques amour ambigus.
+
+--- LES DEUX + TOUS (28 profils + LOSENGIER) ---
+Version longue. Tout. Le LOSENGIER apparaît en 11e ou 12e position,
+placé juste après un NORMAL (JORDAN, MÉLANIE, NICO ou LÉANA) pour que
+son "je vois vraiment" sonne comme une délivrance.
+
+
+==============================
+ORDRE D'ESCALADE — VERSION LONGUE
+==============================
+
+1.  SHAUNA — absurde doux (rodage)
+2.  BENJAMIN — RP, first cringe
+3.  NABILLA — mépris nomade positive
+4.  KELLY — folie mariage
+5.  JAZZ — positive people qui éjecte
+6.  DYLAN — couple libre menteur
+7.  GIUSEPPE — "je suis pas raciste mais"
+8.  ANTHONY — stats + black pill
+9.  NIKOLA — crypto scam
+10. GREG — couple libre + beast
+11. MÉLANIE — normale divorcée (premier effondrement doux)
+12. [ LOSENGIER ] — planqué, photo floue
+13. JORDAN — normal fatigué (filet si le losengier a été skippé)
+14. MILLA — ex de l'ex
+15. AURORE — poly conceptuelle
+16. STEVEN — the beast triste
+17. SARAH-LOPEZ — cherche parent 2
+18. THIBAULT — Playmobil
+19. NICO — résigné honnête
+20. LÉANA — en deuil (dernier effondrement)
+21. KIM — copine collège
+22. TRESSIA — scam caution
+23. LORENZO — musicien collectionneur
+24. MAEVA — chat Sardine
+25. ENZO — potes mecs
+26. VANESSA — coach qui vend
+27. BILEL — timide lourd
+28. KENDRA-AYEM-JESSICA — groupe
+29. BRYAN — sport relou
+
+
+==============================
+CONCLUSION COMMUNE
+==============================
+
+(Les alexandrins existants de minder_surprise.txt v1 restent,
+"Les parents de mes parents ne comprennent plus ce temps"
+jusqu'à "Je suis née fin des eighties, loin de tout ces millénials.")
+
+
+==============================
+CHOIX FINAL
+==============================
+
+  [ Supprimer l'appli ]         → fin 1 existante (elle réinstalle)
+  [ Continuer à swiper ]        → fin 2 existante (la boucle)
+  [ Sortir boire un verre ]     → UNIQUEMENT si "les deux + tous" sans
+                                   losengier matché → bascule vers LA ZADE
+
+
+==============================
+NOTES D'IMPLÉMENTATION
+==============================
+
+- Filtre indicatif : toujours 10+ profils, avec commentaire NARRATEUR
+  si l'algo doit déborder ("la base de données est ce qu'elle est").
+- Scroll fluide, carte par carte, comme une vraie appli.
+- [ Arrêter ] apparaît tous les 3-4 profils. Cliquer dessus = conclusion directe.
+- Losengier : carte visuellement différente (pas de prénom, photo floue,
+  bio plus longue) sans que ce soit dit frontalement.
+- Pont LA ZADE : déclenché par matcher losengier OU choisir "Sortir boire un verre".

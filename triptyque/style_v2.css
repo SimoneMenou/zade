@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  height: 100dvh;
+  background: #000;
+  color: #fff;
+  font-family: 'Courier Prime', 'Courier New', ui-monospace, monospace;
+  overflow: hidden;
+}
+
+#start-screen {
+  position: fixed; inset: 0; z-index: 10;
+  background: #000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  cursor: pointer;
+}
+#start-screen.hide { display: none; }
+#start-screen h1 {
+  font-weight: 400;
+  font-size: clamp(32px, 5vw, 48px);
+  letter-spacing: 0;
+}
+#start-screen .sub,
+#start-screen .hint {
+  font-size: 13px;
+  opacity: 0.5;
+}
+#start-screen .hint { margin-top: 26px; font-size: 12px; opacity: 0.3; }
+
+#stage {
+  height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+#vignette {
+  width: min(720px, 88vw);
+  padding: 40px 20px;
+  text-align: left;
+}
+
+#day-header {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.35em;
+  opacity: 0;
+  margin-bottom: 28px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(209, 31, 47, 0.35);
+  transition: opacity 1.4s ease;
+}
+#day-header:empty { display: none; }
+#day-header.show { opacity: 0.7; }
+
+#speaker {
+  font-size: 13px;
+  text-transform: uppercase;
+  opacity: 0.55;
+  margin-bottom: 16px;
+}
+
+#line {
+  font-size: clamp(15px, 1.8vw, 18px);
+  line-height: 1.7;
+  white-space: pre-line;
+  min-height: 2em;
+}
+
+#choices {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 28px;
+  align-items: flex-start;
+}
+#choices button {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-family: inherit;
+  font-size: clamp(14px, 1.7vw, 17px);
+  padding: 4px 0;
+  cursor: pointer;
+  opacity: 0.55;
+  text-align: left;
+}
+#choices button:hover { opacity: 1; color: #d11f2f; }
+#choices button::before { content: "> "; color: #d11f2f; opacity: 0.7; }
+
+#field, #grain, #vignette #speaker:empty, #nav { display: none; }

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>La Zade</title>
+<link rel="stylesheet" href="style_v2.css">
+</head>
+<body>
+
+<div id="start-screen" onclick="startPlay()">
+  <h1>La Zade</h1>
+  <p class="sub">le mâle propre</p>
+  <p class="hint">cliquer pour entrer</p>
+</div>
+
+<main id="stage">
+  <div id="field"></div>
+  <div id="grain"></div>
+
+  <div id="vignette" onclick="advance()">
+    <div id="speaker"></div>
+    <div id="line"></div>
+    <div id="choices"></div>
+  </div>
+
+  <div id="nav">cliquer pour avancer</div>
+</main>
+
+<script src="script_v2.js"></script>
+</body>
+</html>
